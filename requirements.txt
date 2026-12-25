@@ -1,0 +1,6 @@
+streamlit - Web application and interactive UI
+pandas - Data manipulation and preprocessing
+numpy - Numerical computations
+scikit-learn - Model training, evaluation and prediction
+matplotlib - Data visualization
+seaborn - Statistical data visualization
